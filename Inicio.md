@@ -9,25 +9,44 @@ Este repositorio está destinado a almacenar los proyectos y ejercicios realizad
 * **Python:** Carpeta que contiene los proyectos y ejercicios relacionados con Python.
 ## Contenido del Repositorio
 **Java**
-* Proyecto 1: Descripción breve del proyecto y sus funcionalidades principales.
-* Ejercicio 1: Descripción breve del ejercicio y los conceptos clave abordados.
-* Proyecto 2: Descripción breve del proyecto y sus funcionalidades principales.
-* Ejercicio 2: Descripción breve del ejercicio y los conceptos clave abordados.
-...
+* Clase 1 Laboratorio en Java
+* Clase 2 Bloques y mucho más
+* Clase 3 forEach, Autoboxing, Unboxing, Modificadores de acceso
+* Clase 4 Sobreescritura, Polimorfismo y instanceof
+* Clase 5 Conversión de objetos, Downcasting, Upcasting, hashcode, equals, abstracción
+* Clase 6 Una nueva herramienta de trabajo en programación
+* Clase 7 Interfaces en Java
+* Clase 8 Excepciones en Java
+* Clase 9 Comenzamos con Proyectos: CalculadoraUTN
+* Clase 10 Proyecto Listar Personas
+
 
 **JavaScript**
-* Proyecto 1: Descripción breve del proyecto y sus funcionalidades principales.
-* Ejercicio 1: Descripción breve del ejercicio y los conceptos clave abordados.
-* Proyecto 2: Descripción breve del proyecto y sus funcionalidades principales.
-* Ejercicio 2: Descripción breve del ejercicio y los conceptos clave abordados.
-...
+* Clase 1 Ciclos
+* Clase 2 Arreglos
+* Clase 3 Funciones
+* Clase 4 Objetos Parte 1
+* Clase 5 Objetos Parte 2
+* Clase 6 Clases Parte 1
+* Clase 7 Clases Parte 2
+* Clase 8 Static
+* Clase 9 Herencia
+* Clase 10 Proyecto Ventas
+
 
 **Python**
-* Proyecto 1: Descripción breve del proyecto y sus funcionalidades principales.
-* Ejercicio 1: Descripción breve del ejercicio y los conceptos clave abordados.
-* Proyecto 2: Descripción breve del proyecto y sus funcionalidades principales.
-* Ejercicio 2: Descripción breve del ejercicio y los conceptos clave abordados.
-...
+* Clase 1 Excepciones
+* Clase 2 Manejo de Archivos
+* Clase 3 Proyecto catálogo de peliculas
+* Clase 4 Postgresql y Python
+* Clase 5 Registros con Postgresql y Python
+* Clase 6 Transacciones en Postgresql y Python
+* Clase 7 Capa de Datos: Logging y Postgresql Parte 1
+* Clase 8 Capa de Datos: Logging y Postgresql Parte 2
+* Clase 9 Capa de Datos Parte 3
+* Clase 10 Pool de conexiones con Python y Postgresql
+
+
 
 
 ## Recursos Adicionales
