@@ -1,0 +1,1 @@
+Semana tras semana el esfuerzo y dedicacin de este grupo , la coordinacion la empatia para con todos ha sido muy buena, organizacion reuniones y flexibilidad asi como autoindependencia de cada integrante , todo esto junto al aprendizaje junto a toods los integrantes de la UTN nos lleva a este camino  maravilloso que es Aprender!!!
